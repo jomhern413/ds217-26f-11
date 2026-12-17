@@ -1,0 +1,3 @@
+station_name,observed_hours,expected_hours,missing_hours,coverage_pct,first_timestamp,last_timestamp
+Foster Weather Station,25410,26303,893,96.60495000570278,2022-01-01 00:00:00,2024-12-31 23:00:00
+Oak Street Weather Station,25485,26303,818,96.89008858305137,2022-01-01 00:00:00,2024-12-31 23:00:00
